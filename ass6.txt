@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> Validate Form</title>
+</head>
+<body>
+
+<h2>Registration Form</h2>
+
+<form onsubmit="return validateForm()">
+
+Name:<br>
+<input type="text" id="name"><br><br>
+
+Eamil:<br>
+<input type="text" id="email"><br><br>
+
+Password:<br>
+<input type="password" id="password"><br><br>
+
+<input type="submit" value="Submit">
+
+</form>
+
+<script>
+function validateForm(){
+
+let name=document.getElementById("name").value;
+let email=document.getElementById("email").value;
+let password=document.getElementById("password").value;
+
+if (name==""){
+alert("Name cannot be Empty");
+return false;}
+
+if (!email.includes("@")){
+alert("Enter Valid Email");
+return false;}
+
+if(password.length <6){
+alert("Password must be at least 6 characters");
+return false;}
+
+alert("Form Submitted Successfully");
+return true;
+
+}
+</script>
+
+</body>
+</html>

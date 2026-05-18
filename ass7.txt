@@ -1,0 +1,69 @@
+pr 7dom
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dynamic Content using DOM</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+            background-color: #f2f2f2;
+        }
+
+        #content {
+            margin-top: 20px;
+            font-size: 22px;
+            color: darkblue;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            background-color: blue;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkblue;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Dynamic Content using JavaScript DOM</h1>
+
+    <button onclick="showMessage()">Click Me</button>
+
+    <div id="content">
+        Welcome!
+    </div>
+    <Br><br>
+        <h2>Add items</h2>
+        <input type="text" id="iteminput" placeholder="Enter an item">
+        <button onclick="addItem()">Add Item</button>
+        <ul id="itemlist"></ul>
+
+    <script>
+        function addItem(){
+            let iteminput=document.getElementById('iteminput').value;
+            let itemlist=document.getElementById('itemlist');
+            let li=document.createElement('li');
+            li.textContent=iteminput;
+            itemlist.appendChild(li);
+        }
+        function showMessage() {
+            document.getElementById("content").innerHTML =
+                "Hello! This content is changed dynamically using DOM.";
+        }
+    </script>
+
+</body>
+</html>

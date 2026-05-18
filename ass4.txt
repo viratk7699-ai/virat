@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS</title>
+
+<style>
+
+h1{
+color:blue;
+text-align:center;
+}
+
+table{
+border-collapse:collapse;
+width:40%;
+}
+
+table th,td{
+border :1px solid black;
+padding: 10px;
+}
+
+.highlight{
+background-color:orange;
+}
+
+</style>
+</head>
+<body>
+
+<h1>Student Table</h1>
+
+<table>
+<tr>
+<th>Name</th>
+<th>Marks</th>
+</tr>
+
+<tr>
+<td class="highlight">Nishant</td>
+<td>89</td>
+</tr>
+
+<tr>
+<td> Om</td>
+<td>60</td>
+</tr>
+
+</table>
+</body>
+</html>
